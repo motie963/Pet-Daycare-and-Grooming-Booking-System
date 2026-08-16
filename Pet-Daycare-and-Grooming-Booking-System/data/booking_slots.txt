@@ -1,0 +1,4 @@
+SL001|2026-02-19|Morning|Available
+SL002|2026-02-19|Afternoon|Available
+SL003|2026-02-21|Morning|Full
+SL004|2026-02-21|Afternoon|Available

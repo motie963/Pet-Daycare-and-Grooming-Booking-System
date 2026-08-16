@@ -1,0 +1,9 @@
+B001|P004|Daycare|2026-08-07|Grooming
+B002|P001|Daycare|2026-02-21|Afternoon|Confirmed
+B003|P003|Grooming|2026-02-22|Morning|Ready for Pickup
+B004|P002||2026-02-21|Rescheduled|Afternoon|Pending
+O003|P003|S003|2026-09-18|12:00|Requested
+O003|P003|S003|2026-08-17|12:00|Requested
+B005|O001|P001|S001|2026-03-09|12:00|Requested
+B006|P005|Grooming|2026-12-03|Cancelled
+O007|P006|S005|2026-03-10|12:00|Requested

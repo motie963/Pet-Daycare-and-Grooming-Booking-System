@@ -1,0 +1,5 @@
+S001|Grooming w/o Haircut|20|8
+S002|Daycare|15|10
+S003|Full Grooming |50|3
+S004|Full Day Boarding |30|8
+S005|Only Haircut|30|8

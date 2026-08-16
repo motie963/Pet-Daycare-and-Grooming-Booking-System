@@ -1,0 +1,7 @@
+P001|O001|Simba|Cat
+P002|O002|Piu|Cat
+P003|O003|Xixi|Dog
+P004|O005|Luna|Cat
+P005|O001|Ice|Cat
+P006|O007|candy|cat
+P007|O008|Buck|Dog

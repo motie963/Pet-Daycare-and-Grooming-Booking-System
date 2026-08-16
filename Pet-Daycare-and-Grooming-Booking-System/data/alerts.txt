@@ -1,0 +1,3 @@
+A001|P001|Needs allergy-safe shampoo
+A002|P002|Do not mix with large dogs
+A003|P003|Medication at 2 PM

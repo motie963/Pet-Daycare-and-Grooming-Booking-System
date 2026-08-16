@@ -1,0 +1,10 @@
+CL001|B001|P001|Checked In|09:00
+CL002|B001|P001|Feeding Done|10:00
+CL003|B001|P001|Ready for Pickup|12:00CL001|B002|P001|Grooming|15:00
+CL001|B003|P003|Ready for Pickup|16:00
+CL001|B003|P003|Ready for Pickup|15:00
+CL001|B001|P004|Allergic to Peanut Butter|14:00
+0003|12:30|13:00|Completed
+P003|16:00|14:00|Special Request
+CL001|B001|P004|Grooming|1:40
+P004|15:00|16:00|Overdue
